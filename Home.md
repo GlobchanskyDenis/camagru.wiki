@@ -6,6 +6,8 @@ Camagru - это моя собственная версия instagram сайта
 
 Стэк технологий - PHP, native JS, AJAX, MySQL.
 
+![Scene 1](https://github.com/GlobchanskyDenis/camagru/blob/master/img/sample.png)
+
 Проект предназначен для учебных целей.
 
 Описание файлов:
