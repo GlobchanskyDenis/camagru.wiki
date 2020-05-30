@@ -6,7 +6,7 @@ Camagru - это моя собственная версия instagram сайта
 
 Стэк технологий - PHP, native JS, AJAX, MySQL.
 
-![Scene 1](https://github.com/GlobchanskyDenis/camagru/blob/master/img/sample.png)
+![Scene 1](https://github.com/GlobchanskyDenis/camagru/blob/master/img/sample1.png)
 
 Проект предназначен для учебных целей.
 
@@ -27,6 +27,8 @@ Camagru - это моя собственная версия instagram сайта
 * `profile.php` - личная галерея пользователя.
 * `mailConfirm.php` - страница валидации пользователя с функциями изменения почты на этапе валидации, повторной отправки письма валидации.
 * `snapchat.php` - страница создания фотографий.
+
+![Scene 2](https://github.com/GlobchanskyDenis/camagru/blob/master/img/sample2.png)
 
 ### Как развернуть
 
