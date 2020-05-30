@@ -37,11 +37,18 @@ sendmail_path = /usr/sbin/ssmtp -t
 В моем случае php будет пользоваться почтовой утилитой ssmtp. Ее можно установить через apt-get install ssmtp. В отличие от почтового сервера она не хранит почту а сразу отправляет ее по адресу указанному в настройках. Настройки находятся в /etc/ssmtp/ssmtp.conf. Вам понадобятся права администратора. Важно отметить что вам понадобится почта gmail - так как, например, yandex пользуется ssl шифрованием, а утилита ssmtp по видимому - только tls. В свою очередь gmail предоставляет возможности как ssl так и tls шифрования. Узнать как настроить свою почту а такжо порты можно тут https://support.google.com/mail/answer/7126229?hl=ru . Отрадактируем /etc/ssmtp/ssmtp.conf:
 
 > `root=yourMail@gmail.com`
+
 > `mailhub=smtp.gmail.com:587`
+
 > `hostname=_HOSTNAME_`
+
 > `FromLineOverride=NO`
+
 > `UseTLS=YES`
+
 > `UseSTARTTLS=YES`
+
 > `AuthUser=yourMail@gmail.com`
+
 > `AuthPass=yourPassword`
 
