@@ -18,6 +18,8 @@ Camagru - это моя собственная версия instagram сайта
 * `view` - frontend + header и footer
 * `/` - PHP файлы, которые (если бы проект был выполнен как MVC - а это не так) выполняют роль controller + view (верстка). Каждый файл представляет раздел сайта.
 
+![Scene 2](https://github.com/GlobchanskyDenis/camagru/blob/master/img/sample2.png)
+
 Описание разделов сайта:
 * `index.php` - стартовая
 * `signIn.php` - авторизация пользователя
@@ -28,7 +30,7 @@ Camagru - это моя собственная версия instagram сайта
 * `mailConfirm.php` - страница валидации пользователя с функциями изменения почты на этапе валидации, повторной отправки письма валидации.
 * `snapchat.php` - страница создания фотографий.
 
-![Scene 2](https://github.com/GlobchanskyDenis/camagru/blob/master/img/sample2.png)
+
 
 ### Как развернуть
 
@@ -36,11 +38,11 @@ Camagru - это моя собственная версия instagram сайта
 
 > `sudo apt-get install php7.4`
 
-> `sudo apt-get install php7.4-gd` - Это для работы с изображениями.
+> `sudo apt-get install php7.4-gd`< - Это для работы с изображениями.
 
 > `sudo apt-get install php-mysql`
 
-> `sudo apt-get install ssmtp` - Это почтовая утилита
+> `sudo apt-get install ssmtp`< - Это почтовая утилита
 
 Клонируете репозиторий, затем редактируете `config/database.php` указывая адрес сервера MySQL, логин, пароль. В этой же папке есть скрипт setup.sh - при его запуске в БД создадутся таблицы и первые пользователи. Далее вам нужно настроить php.ini на передачу почты. В моем случае на убунту он лежал в `/etc/php/7.4/cli/php.ini` . В разделе `[mail function]` (примерно середина документа) нужно отредактировать строку 
 
